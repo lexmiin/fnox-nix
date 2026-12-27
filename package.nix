@@ -7,25 +7,25 @@
   releases = {
     aarch64-darwin = {
       target = "aarch64-apple-darwin";
-      hash = "sha256-bBU0aGfkQb8OjKwgg+iXsIwHX0bOn7gWK60wjlOxUh0=";
+      hash = "sha256-Ti+B5Ntcr7LR6sqV/qiR6U6QvAmRpTgyMPPmmKK2prQ=";
     };
     x86_64-darwin = {
       target = "x86_64-apple-darwin";
-      hash = "sha256-O/zuVxZs0ZW0mF7hKEzmP7YVWarC8pYgv6/3zZSHuQM=";
+      hash = "sha256-RyQT8yx5WqsgUha6Ml4XrG81NG0O34jZr8gDO1/A5LI=";
     };
     aarch64-linux = {
       target = "aarch64-unknown-linux-musl";
-      hash = "sha256-+dtNC5dimmc0b6kKY0ImaX/ta/0h4+EJqmkcpa9r51A=";
+      hash = "sha256-d7MEQI3Amgirzvt3W/RFxaO7dLGyUqgeRIzHwLNhIVA=";
     };
     x86_64-linux = {
       target = "x86_64-unknown-linux-musl";
-      hash = "sha256-pD8udVZtWRy6JAZisaHBZdD1cYPh6H32lkCLXjW48jg=";
+      hash = "sha256-oC0kfnLmEItrhAzyMofOveUiZQ70tS748oTSLxP5oSg=";
     };
   };
 in
   stdenvNoCC.mkDerivation rec {
     pname = "fnox";
-    version = "1.54.0";
+    version = "1.55.0";
 
     src = let
       system = stdenvNoCC.hostPlatform.system;
